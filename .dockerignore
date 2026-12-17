@@ -1,0 +1,5 @@
+.git
+build
+*.so
+dpilqr/bbdynamicswrap.cpp
+logs
